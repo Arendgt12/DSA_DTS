@@ -14,7 +14,7 @@ struct BSTNode{
 };
 
 void insertRecursive(BSTNode*& root, int value);
-
+void insertIterative(BSTNode*& root, int value);
 
 int main() {
 
@@ -32,4 +32,14 @@ if(value < root->data) {
 } else if(value > root->data) {
     insertRecursive(root->right, value);
 }
+}
+
+void insertIterative(BSTNode*& root, int value) {
+if (!root) {
+     root = new BSTNode(value);
+     return;
+}
+// Set up a trailing pointer
+BSTNode* cur = root;
+BSTNode* parent = nullptr;
 }
